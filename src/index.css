@@ -1,0 +1,60 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --layout-max-width: 1176px;
+  --layout-padding-inline: clamp(1rem, 4vw, 1.5rem);
+
+  --surface: rgba(30, 32, 37, 1);
+  --bg: var(--surface);
+  --bg-elevated: var(--surface);
+  --bg-card: var(--surface);
+  --accent: #ff1e39;
+  --accent-hover: #ff3952;
+  --text: #ffffff;
+  --text-muted: #9ca3af;
+  --border: #2a2a2a;
+  --font-ui: "Alumni Sans", system-ui, sans-serif;
+  --font-display: "Alumni Sans", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  font-family: var(--font-ui);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100%;
+  background: var(--surface);
+  box-sizing: border-box;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
